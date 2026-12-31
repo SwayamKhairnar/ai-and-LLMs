@@ -13,8 +13,16 @@ OLLAMA_API_KEY = os.getenv("OLLAMA_API_KEY", "ollama")
 MODEL = os.getenv("OLLAMA_MODEL")
 EMBED_MODEL = os.getenv("OLLAMA_EMBED_MODEL", "nomic-embed-text")
 
+def _parse_bool_env(name: str, default: bool = False) -> bool:
+    """Parse a boolean environment variable."""
+    value = os.getenv(name)
+    if value is None:
+        return default
+    return value.strip().lower() in {"1", "true", "yes", "on"}
+
+
 MAX_TOOL_ROUNDS = 5
-DEBUG = True
+DEBUG = _parse_bool_env("DEBUG", default=False)
 
 
 # ==========================================
