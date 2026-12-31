@@ -1,0 +1,23 @@
+NovaTech Solutions - Hiring Process Guide
+Last Updated: January 2026
+
+1. Overview
+Our hiring process is designed to be transparent, fair, and completed within 21 calendar days from the initial application to the final offer.
+
+2. Stages of Hiring
+- Stage 1: Application Review (2-3 business days)
+  Recruiters review resumes and portfolios for core role requirements.
+- Stage 2: Initial Screening Call (30 minutes)
+  A phone or video call with a Talent Acquisition Specialist to discuss experience, role expectations, and compensation range.
+- Stage 3: Technical / Role-Specific Assessment (60-90 minutes)
+  For engineering roles, this is a live coding session or system design discussion. For non-technical roles, it is a short take-home case study (capped at 3 hours of work).
+- Stage 4: Panel Interview (2 hours)
+  Two back-to-back interviews with the Hiring Manager and potential teammates covering collaboration, problem-solving, and cultural fit.
+- Stage 5: Final Offer & Background Check
+  Verbal offers are extended within 48 hours of the final interview, followed by a formal written offer letter and standard 5-business-day background verification.
+
+3. Employee Referral Bonus
+Current full-time employees who refer a candidate that gets hired and completes 90 days of employment receive a referral bonus of INR 50,000 (for mid-level roles) or INR 80,000 (for senior/lead roles). Intern referrals are eligible for a INR 15,000 bonus.
+
+4. Re-application Policy
+Candidates who are not selected after Stage 3 or Stage 4 may re-apply for the same role after a cooling-off period of 6 months.

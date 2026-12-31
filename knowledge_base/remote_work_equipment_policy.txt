@@ -1,0 +1,19 @@
+NovaTech Solutions - Remote Work & Equipment Policy
+Last Updated: January 2026
+
+1. Hybrid Work Schedule
+NovaTech operates on a hybrid model:
+- Core In-Office Days: Tuesday and Wednesday are mandatory in-office days for all employees living within 35 km of the Pune or Bengaluru offices.
+- Flexible Days: Monday, Thursday, and Friday can be worked remotely.
+- Full Remote Exceptions: Require VP-level approval and are reviewed annually.
+
+2. Work Hours & Core Collaboration Window
+Standard work hours are 40 hours per week. While start and end times are flexible, all employees must be available online during the core collaboration window of 11:00 AM to 4:00 PM IST.
+
+3. Home Office & Equipment Stipend
+- Laptop & Accessories: Every new hire receives a company-issued laptop (MacBook Pro M3 or Dell XPS 15), a charger, and a wireless mouse.
+- Home Office Setup Stipend: One-time reimbursement of up to INR 25,000 for purchasing an ergonomic chair, desk, or external monitor. Claims must be submitted within 90 days of joining.
+- Internet Reimbursement: Monthly reimbursement of up to INR 1,500 for high-speed home broadband.
+
+4. Equipment Return
+Upon resignation or termination, all company-issued hardware must be returned to the IT department on the last working day. Failure to return equipment will result in deduction from the final settlement.
